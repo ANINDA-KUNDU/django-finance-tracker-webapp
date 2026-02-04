@@ -1,0 +1,82 @@
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+}
+.iron{
+    flex: 1;
+    min-width: 30%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.gold{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.gold:hover{
+    font-weight: bold;
+    color: navy;
+    transition: 1.2s;
+    scroll-behavior: smooth;
+}
+.copper{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.copper:hover{
+    font-weight: bold;
+    transition: 1s;
+    scroll-behavior: smooth;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.steel{
+    text-decoration: none;
+    color: black;
+    scroll-behavior: smooth;
+    font-size: 20px;
+    margin: 5%;
+}
+.steel:hover{
+    border: 3px solid firebrick;
+    border-radius: 20px;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+    background-color: red;
+    transition: 1s ease;
+    scroll-behavior: smooth;
+    margin: 7%;
+}
+.lithium{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 10px;
+    scroll-behavior: smooth;
+}
+.lithium:hover{
+    font-weight: bold;
+    transition: 0.5s ease;
+    scroll-behavior: smooth;
+}
+.nikel{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 10px;
+    scroll-behavior: smooth;
+}
+.nikel:hover{
+    font-weight: bold;
+    color: white;
+    padding: 10px;
+    border: 1px solid #072707;
+    border-radius: 15px;
+    background-color: #35ff35;
+    scroll-behavior: smooth;
+    transition: 0.5s ease;
+}

@@ -1,0 +1,50 @@
+{% extends 'core/base.html' %}
+{% load static  %}
+{% block title  %}Create Audit{% endblock %}
+{% block content  %}
+
+{% if messages %}
+    {% for message in message %}
+        {% if message.tags == 'error' %}
+            <p class = "error">{{message}}</p>
+        {% else %}
+            <p class = "success">{{message}}</p>
+        {% endif  %}
+    {% endfor  %}
+{% endif %}
+
+
+
+{%  if profiles.income == 0 %}  
+    <a href = "{% url 'create_income' %}">Add Income</a>
+{%  endif %}
+
+
+
+<div class = "air">
+    <form method = 'POST' class = "wind">
+        {% csrf_token %}
+
+        <h1>Create Audit Page</h1>
+
+        <div>
+            <label class = "earth">Name</label>
+            <input type = "text" name = "name" class = "fire">
+        </div>
+        <div>
+            <label class = "earth">Type</label>
+            <select name = "expense" class = "water">
+                <option value = "POSITIVE" name = "expense">Positive</option>
+                <option value = "NEGETIVE" name = "expense">Negetive</option>
+            </select>
+        </div>
+        <div>
+            <label class = "earth">Amount</label>
+            <input type = "number" name = "amount" class = "fire">
+        </div>
+        <button type = "submit" class = "thunder">Audit</button>
+
+    </form>
+</div>
+
+{%  endblock %}

@@ -1,0 +1,19 @@
+{% load static  %}
+
+<header>
+    <nav>
+        <div >
+            <a href = "{% url 'home' %}" class = "gold">ANINDAFinance</a>
+        </div>
+        <div class = "iron">
+            {% if user.is_authenticated %}
+                <a href = "{% url 'home' %}" class = "copper">Home</a>
+                <a href = "{%  url 'logout' %}" class = "steel">Logout</a>
+                <a href = "{% url 'create_audit' %}" class = "ferrus">Create Audit</a>
+            {% else %}
+                <a href = "{% url 'signup' %}" class = "lithium">Signup</a>
+                <a href = "{% url 'login'  %}" class = "nikel">Login</a>
+            {% endif  %}
+        </div>
+    </nav>
+</header>

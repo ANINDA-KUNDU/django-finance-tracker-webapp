@@ -1,0 +1,43 @@
+.tea{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    height: 60vh;
+}
+.leaf{
+    border: 2px solid black;
+    border-radius: 15px;
+    min-width: 400px;
+    margin-top: 15px;
+}
+.leaf h1{
+    text-align: center;
+}
+.milk{
+    display: block;
+    font-weight: bold;
+    margin-left: 10px;
+}
+.sugar{
+    min-width: 350px;
+    height: 40px;
+    margin-left: 10px;
+    border-radius: 7px;
+    border: 2px solid black;
+    font-size: 30px;
+    padding-left: 10px;
+}
+.coffee{
+    min-width: 380px;
+    height: 40px;
+    border-radius: 15px;
+    font-size: 15px;
+    margin: 10px;
+    background-color: white;
+}
+.coffee:hover{
+    background-color: skyblue;
+    font-weight: bold;
+    color: white;
+}

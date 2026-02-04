@@ -1,0 +1,112 @@
+{% extends 'core/base.html'  %}
+{% load static  %}
+{% block title  %}Home Page{% endblock  %}
+{% block content  %}
+
+<h1>Home Page</h1>
+
+<div>
+    {% if user.is_authenticated %}
+        <p class = "paper">Welcome, {{user.username}}</p>
+    {% else %}
+        <p>You need to login. You are not logged in.</p>
+    {% endif  %}
+</div>
+
+
+<div class = "bowl">
+    {% if messages %}
+        {% for message in messages %}
+            {% if message.tags == 'error' %}
+                <p class = "error">{{message}}</p>
+            {% else %}
+                <p class = "success">{{message}}</p>
+            {% endif  %}
+        {% endfor  %}
+    {% endif  %}
+</div>
+
+
+{%  if profiles.income == 0 %}
+    <a href = "{% url 'create_income' %}" class = "plate">Create Income</a>
+{% else %}
+    <P class = "cup"><strong>Income:</strong>&nbsp;${{profiles.income}}</P>
+{%  endif %}
+
+<p class = "cup"><strong>Balance:</strong>&nbsp;${{profiles.balance}}</p>
+
+
+<div class = "cook">
+    {% for expense in expenses %}
+        <div class = "{% cycle 'kitchen1'  'kitchen2' %}">
+            <p class = "food">{{expense.name}}</p>
+            <p class = "food">{{expense.expense_type}}</p>
+            {% if expense.expense_type == 'NEGETIVE' %}
+                <div class = "oven">
+                    <p class = "negetive">-</p>
+                    <p class = "negetive">${{expense.amount}}</p>
+                </div>
+            {% else %}
+                <div class = "oven">                
+                    <p class = "positive">+</p>
+                    <p class = "positive">${{expense.amount}}</p>
+                </div>
+            {% endif  %}
+        </div>
+    {% endfor  %}
+</div>
+
+
+<div class = "aninda">
+    <div class = "django">
+    <canvas id="myChart"></canvas>
+    </div>
+</div>
+
+{{ labels|json_script:"chart-labels" }}
+{{ data|json_script:"chart-data" }}
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+  const labels = JSON.parse(
+    document.getElementById('chart-labels').textContent
+  );
+
+  const data = JSON.parse(
+    document.getElementById('chart-data').textContent
+  );
+
+  const ctx = document.getElementById('myChart');
+
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: labels,
+      datasets: [{
+        label: 'Financial Overview ($)',
+        data: data,
+        borderWidth: 1,
+        backgroundColor: [
+          '#2196F3',  // Income - blue
+          '#4CAF50',  // Balance - green
+          '#F44336'   // Expense - red
+        ]
+      }]
+    },
+    options: {
+      animation: false,
+      responsive: true,
+      scales: {
+        y: {
+          beginAtZero: true
+        }
+      }
+    }
+  });
+</script>
+
+
+
+{% endblock  %}

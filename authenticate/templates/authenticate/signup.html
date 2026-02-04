@@ -1,0 +1,56 @@
+{% extends 'core/base.html' %}
+{% load static  %}
+{% load socialaccount %}
+{% block title  %}SignUp Page{% endblock  %}
+{% block content  %}
+
+
+{% if messages  %}
+    {% for message in messages %}
+        {% if message.tags == 'error' %}
+            <p class = "error">{{message}}</p>
+        {% else %}
+            <p class = "success">{{message}}</p>
+        {% endif  %}
+    {% endfor  %}
+{% endif  %}
+
+<div class = "physics">
+    <form method = "POST" class = "solar">
+        {% csrf_token %}
+        <h1>Signup Page</h1>
+        <div>
+            <label class = "atom">First Name</label>
+            <input type = "text" name = "first_name" class = "molecule">
+        </div>
+        <div>
+            <label class = "atom">Last Name</label>
+            <input type = "text" name = "last_name" class = "molecule">
+        </div>
+        <div>
+            <label class = "atom">Username</label>
+            <input type = "text" name = "username" class = "molecule">
+        </div>
+        <div>
+            <label class = "atom">Email</label>
+            <input type = "email" name = "email" class = "molecule">
+        </div>
+        <div>
+            <label class = "atom">Password</label>
+            <input type = "password" name = "password" class = "molecule">
+        </div>
+        
+        <button type = "submit" class = "thesis">SignUp</button>
+
+        <div class = "google">
+            <img src = "{% static 'image/google_icon.jpg' %}" alt = "Google" class = "gicon">
+            <a href = "{% provider_login_url 'google' %}">Sign With Google</a>
+        </div>
+        <div>
+            <p>If you alrady have an account? <a href = "{% url 'login' %}">Login</a></p>
+        </div>
+    </form>
+</div>
+
+
+{% endblock %}

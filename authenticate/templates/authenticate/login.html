@@ -1,0 +1,39 @@
+{% extends 'core/base.html'  %}
+{% load static  %}
+{% block title  %} Login Page {% endblock  %}
+{% block content  %}
+
+
+
+{% if messages %}
+    {% for message in messages %}
+        {% if message.tags == 'error'  %}
+            <p class = "error">{{message}}</p>
+        {% else %}
+            <p class = "success">{{message}}</p>
+        {% endif  %}
+    {% endfor  %}
+{% endif  %}
+
+<div class = "machine">
+    <form method = "POST" class = "hammer">
+        {% csrf_token %}
+        <h1>Login Page</h1>
+
+        <div>
+            <label class = "nut">Username</label>
+            <input type = "text" name = "username" class = "bolt">
+        </div>
+        <div>
+            <label class = "nut">Password</label>
+            <input type = "password" name = "password" class = "bolt">
+        </div>
+        <button type = "submit" class = "spade">Login</button>
+        <div class = "crane">
+            <a>Have you forgotton your password? <a href = "{% url 'forget_password'  %}">Forget Password</a>
+        </div>
+    </form>
+</div>
+
+
+{% endblock  %}

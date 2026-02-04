@@ -1,0 +1,42 @@
+.camera{
+    display: flex;
+    flex-wrap: wrap;
+}
+.house{
+    width: 35%;
+}
+.aeroplane{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+}
+.toy{
+    text-align: center;
+}
+.hall{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 10px;
+}
+.hall:hover{
+    font-weight: bold;
+    text-decoration: underline;
+}
+@media (max-width: 768px){
+    .camera{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+    }
+    .house{
+        width: 480px;
+    }
+    .house> h1{
+        font-size: 30px;
+    }
+    .aeroplane{
+        width: 480px;
+    }
+}

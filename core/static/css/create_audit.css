@@ -1,0 +1,63 @@
+.air{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5%;
+}
+.wind{
+    border: 1px solid black;
+    border-radius: 25px;
+    width: 30%;
+    text-align: center;
+}
+.earth{
+    display: block;
+    font-weight: bold;
+    margin-left: 10px;
+    text-align: left;
+    margin-top: 15px;
+}
+.fire{
+    width: 93%;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 25px;
+    padding-left: 15px;
+    font-size: 17px;
+}
+.water{
+    width: 94%;
+    height: 40px;
+    border-radius: 20px;
+    border: 1px solid black;
+    margin: 10px;
+    padding-left: 15px;
+    font-size: 17px;
+}
+.thunder{
+    width: 94%;
+    height: 45px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin: 10px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    background-color: white;
+}
+.thunder:hover{
+    background-color: #0eb50e;
+    font-weight: bold;
+    color: white;
+}
+@media screen and (max-width: 768px){
+    .air{
+        margin: 20px;
+    }
+    .wind{
+        width: 95%;
+    }
+    .fire{
+        width: 90%;
+    }
+}

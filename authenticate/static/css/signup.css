@@ -1,0 +1,80 @@
+.physics{
+    height: 100vh;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.solar{
+    border: 2px solid black;
+    width: 440px;
+    border-radius: 25px;
+}
+.atom{
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.molecule{
+    width: 400px;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 15px;
+    margin-top: 10px;
+    padding-left: 15px;
+    font-size: 17px;
+}
+.thesis{
+    width: 400px;
+    height: 50px;
+    margin-top: 20px;
+    border: 1px solid black;
+    border-radius: 20px;
+    font-size: 17px;
+    background-color: white;
+}
+.thesis:hover{
+    background-color: blue;
+    border:3px solid black;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+}
+.google{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    border-radius: 20px;
+    height: 50px;
+    width: 400px;
+    margin: 20px;
+}
+.google:hover{
+    background-color: orange;
+}
+.google>a{
+    text-decoration: none;
+    color: orange;
+    font-weight: bold;
+}
+.google>a:hover{
+    color: white;
+    font-weight: bold;
+    text-decoration: underline;
+}
+.gicon{
+    height: 35px;
+    width: 37px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    .physics{
+        margin: 20px;
+    }
+}

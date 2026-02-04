@@ -1,0 +1,22 @@
+{% extends 'core/base.html' %}
+{% load static  %}
+{% block title  %}Create Income{% endblock %}
+{% block content  %}
+
+
+
+
+<div class = "tea">
+    <form method = 'POST' class = "leaf">
+        {% csrf_token %}
+        <h1>Create Income</h1>
+        <div>
+            <label class = "milk">Add Income</label>
+            <input type = "number" name = "income" class = "sugar">
+        </div>
+        <button type = "submit" class = "coffee">Add Income</button>
+    </form>
+</div>
+
+
+{% endblock  %}

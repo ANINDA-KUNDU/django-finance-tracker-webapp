@@ -1,0 +1,26 @@
+{% load static %}
+
+<footer>
+    <div class = "camera">
+        <div class = "house">
+            <h1>ANINDAFinance</h1>
+            <p>This is Aninda's Expence Tracker App. This project is developed with Python and Django.
+                We can Add our income and audits. The balance will be displayed afterwards.
+                This is a simple project for myself.
+            </p>
+        </div>
+        <div class = "aeroplane">
+            <a href = "{%  url 'home' %}" class = "hall">Home</a>
+            {%  if user.is_authenticated %}
+                <a href = "{%  url 'logout' %}" class = "hall">Logout</a>
+                <a href = "{%  url 'create_audit' %}" class = "hall">Create Audit</a>
+            {%  else %}
+                <a href = "{%  url 'signup' %}" class = "hall">SignUp</a>
+                <a href = "{%  url 'login' %}" class = "hall">Login</a>
+            {% endif %}
+        </div>
+    </div>
+    <div class = "toy">
+        <p>&copy; All Rights are Reserved by ANINDA KUNDU {% now 'Y' %}</p>
+    </div>
+</footer>

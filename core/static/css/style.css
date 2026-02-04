@@ -1,0 +1,195 @@
+.paper{
+    font-size: 30px;
+    margin: 0px;
+    padding: 0px;
+}
+h1{
+    margin: 0px;
+    padding: 0px;
+}
+.bowl{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.error{
+    font-size: 17px;
+    color: firebrick;
+    font-weight: bold;
+    background-color: #f99e9e;
+    padding: 25px;
+    border-radius: 20px;
+    border: 3px solid  red;
+    min-width: 50%;
+    text-align: center;
+}
+.success{
+    font-size: 17px;
+    color: #075307;
+    font-weight: bold;
+    background-color: #7bd27b;
+    padding: 25px;
+    border-radius: 20px;
+    border: 3px solid  green;
+    min-width: 50%;
+    text-align: center;
+}
+.plate{
+   text-decoration: none;
+   color: black;
+   font-size: 20px;
+   border: 2px solid black;
+   border-radius: 15px;
+   padding: 10px;
+   scroll-behavior: smooth;
+}
+.plate:hover{
+    font-weight: bold;
+    color: navy;
+    padding: 10px;
+    transition: 0.5s ease;
+    scroll-behavior: smooth;
+}
+.plate:hover::after{
+    content: "+";
+    font-size: 25px;
+    font-weight: bold;
+    padding: 10px;
+}
+.cup{
+    font-size: 40px;
+    margin-top: 15px;
+    margin: 0px;
+    padding: 0px;
+}
+.cook{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.kitchen1{
+    background-color: silver;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 5%;
+    margin-right: 5%;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+.kitchen1:hover{
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 15px;
+    transition: .5s ease;
+    scroll-behavior: smooth;
+}
+.kitchen2{
+    background-color: whitesmoke;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 5%;
+    margin-right: 5%;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+.kitchen2:hover{
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 15px;
+    transition: .5s ease;
+}
+.food{
+    margin-left: max(100px);
+    margin-right: max(100px);
+}
+.oven{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: max(100px);
+    margin-right: max(100px);
+}
+.negetive{
+    color: red;
+    font-weight: bold;
+    font-size: 17px;
+}
+.positive{
+    color: green;
+    font-weight: bold;
+    font-size: 17px;
+}
+@media (max-width: 600px){
+    .food{
+        margin-left: min(20px);
+        margin-right: min(20px);
+    }
+    .oven{
+        margin-left: min(20px);
+        margin-right: min(20px);
+    }
+}
+
+.ferrus{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.ferrus:hover{
+    font-weight: bold;
+    border: 3px solid navy;
+    border-radius: 20px;
+    padding: 20px;
+    transition: 1s ease;
+    scroll-behavior: smooth;
+    margin: 5px;
+}
+.ferrus:hover::after{
+    scroll-behavior: smooth;
+    content: "+";
+    margin-left: 5px;
+    font-weight: bold;
+}
+.download{
+    margin: 25px;
+}
+.statement{
+    text-decoration: none;
+    font-size: 17px;
+    color: purple;
+    float: right;
+    margin-right: 100px;
+    scroll-behavior: smooth;
+}
+.statement:hover{
+    padding: 15px;
+    border: 2px solid #370137;
+    border-radius: 20px;
+    font-weight: bold;
+    background-color: #fd62fd;
+    color: white;
+    scroll-behavior: smooth;
+    transition: 0.5s ease;
+}
+@media (max-width: 768px){
+    .statement{
+        margin-right: 30px;
+    }
+    .statement:hover{
+        margin: 0px;
+        padding: 15px;
+        scroll-behavior: smooth;
+    }
+}
+.aninda{
+    height: 60vh;
+    width: auto;
+    margin: 5%;
+}
+.django{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+}
